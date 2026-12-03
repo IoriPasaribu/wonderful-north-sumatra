@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Wonderful North Sumatra: panduan destinasi, kuliner, budaya, peta, dan inspirasi perjalanan di Sumatera Utara." />
+    <meta name="theme-color" content="#183c32" />
+    <title>Wonderful North Sumatra — Explore the Wonders</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preconnect" href="https://thumb.wikimedia.org" />
+    <link rel="preconnect" href="https://upload.wikimedia.org" />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="site-header" id="home">
+      <nav class="navbar container" aria-label="Navigasi utama">
+        <a class="brand" href="#home" aria-label="Wonderful North Sumatra, beranda">
+          <span class="brand-symbol" aria-hidden="true">W</span>
+          <span class="brand-name">WONDERFUL <span>NORTH SUMATRA</span></span>
+        </a>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Buka navigasi">☰</button>
+        <div class="nav-links" id="primaryNav">
+          <a href="#destinasi">Destinasi</a>
+          <a href="#pengalaman">Pengalaman</a>
+          <a href="#peta">Peta</a>
+          <a href="#rencana">Rencana perjalanan</a>
+          <a class="nav-contact" href="#tentang">Tentang kami <span aria-hidden="true">↗</span></a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img class="hero-image" src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Danau_Toba_-_Sumut.jpg/1280px-Danau_Toba_-_Sumut.jpg" alt="Pemandangan Danau Toba di Sumatera Utara" fetchpriority="high" />
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+          <p class="eyebrow"><span class="eyebrow-mark"></span> INDONESIA · SUMATERA UTARA</p>
+          <h1>Wonderful<br /><em>North Sumatra</em></h1>
+          <p class="hero-slogan">“Explore the Wonders, Experience the Beauty of North Sumatra.” <span aria-label="daun">🌿</span></p>
+          <p class="hero-description">Dari kaldera Danau Toba hingga hutan hujan Leuser, temukan alam, budaya, dan cita rasa yang membuat Sumatera Utara selalu punya cerita.</p>
+          <div class="hero-actions">
+            <a class="button button-light" href="#destinasi">Jelajahi destinasi <span aria-hidden="true">↓</span></a>
+            <a class="button button-ghost" href="#peta">Buka peta wisata <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="hero-note"><span class="hero-note-line"></span> SATU PROVINSI, BERAGAM PENGALAMAN</div>
+        </div>
+        <a class="hero-location" href="#destinasi"><span>01</span> DANAU TOBA <span aria-hidden="true">↘</span></a>
+      </section>
+
+      <section class="welcome-section">
+        <div class="container welcome-grid">
+          <div>
+            <p class="eyebrow eyebrow-dark">SELAMAT DATANG DI SUMATERA UTARA</p>
+            <h2>Alam yang megah.<br /><em>Budaya yang hidup.</em></h2>
+          </div>
+          <div class="welcome-copy">
+            <p>Sumatera Utara mengundang Anda dari danau vulkanik dan dataran tinggi yang sejuk hingga hutan tropis, pulau-pulau pesisir, serta kota yang kaya sejarah.</p>
+            <p>Kenali setiap tempat lewat lanskap, tradisi, dan keramahan masyarakatnya—lalu susun perjalanan yang paling sesuai dengan rasa ingin tahu Anda.</p>
+            <a class="text-link" href="#pengalaman">Kenali pengalaman lokal <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="container highlight-row">
+          <span>01 <b>Danau & dataran tinggi</b></span>
+          <span>02 <b>Hutan hujan & pesisir</b></span>
+          <span>03 <b>Budaya & cita rasa</b></span>
+        </div>
+      </section>
+
+      <section class="destinations-section section-pad" id="destinasi">
+        <div class="container">
+          <div class="section-topline">
+            <p class="eyebrow eyebrow-dark">JELAJAHI SUMATERA UTARA</p>
+            <span class="section-note">Pilih suasana, temukan tujuan.</span>
+          </div>
+          <div class="section-heading">
+            <h2>Setiap perjalanan<br />punya <em>pemandangannya.</em></h2>
+            <p>Temukan tempat untuk menikmati alam, mengenal sejarah, dan merasakan kehidupan lokal.</p>
+          </div>
+          <div class="filter-row">
+            <span class="filter-label">KATEGORI</span>
+            <div class="filter-bar" role="group" aria-label="Filter destinasi wisata">
+              <button class="filter-button active" type="button" data-filter="semua" aria-pressed="true">Semua <span>07</span></button>
+              <button class="filter-button" type="button" data-filter="alam" aria-pressed="false">Alam <span>04</span></button>
+              <button class="filter-button" type="button" data-filter="budaya" aria-pressed="false">Budaya <span>03</span></button>
+            </div>
+          </div>
+
+          <div class="destination-grid" id="destinationGrid" aria-live="polite">
+            <article class="destination-card" data-category="alam">
+              <div class="card-image image-toba"><span class="card-category">ALAM</span><span class="card-index">01</span></div>
+              <div class="card-content">
+                <span class="card-meta">SAMOSIR · DANAU TOBA</span>
+                <h3>Danau Toba & Pulau Samosir</h3>
+                <p>Panorama kaldera, desa tepi danau, dan jalan-jalan berliku di Pulau Samosir.</p>
+                <div class="card-actions">
+                  <button
+                    class="card-open"
+                    type="button"
+                    data-name="Danau Toba & Pulau Samosir"
+                    data-location="Kabupaten Samosir, Sumatera Utara"
+                    data-description="Temukan ruang untuk memperlambat ritme di tepian Danau Toba dan Pulau Samosir. Bentang air dan perbukitan menjadi latar untuk menikmati desa, budaya Batak Toba, dan pemandangan alam."
+                    data-highlight="Panorama danau · Desa di Samosir · Lanskap perbukitan"
+                    data-tip="Periksa jadwal kapal dan kondisi cuaca sebelum menyeberang. Sisihkan waktu untuk perjalanan darat maupun penyeberangan."
+                    data-map="toba"
+                  >
+                    Lihat detail <span aria-hidden="true">↗</span>
+                  </button>
+                  <button class="card-map" type="button" data-map-target="toba" aria-label="Tampilkan Danau Toba pada peta">Peta</button>
+                </div>
+              </div>
+            </article>
+            <article class="destination-card" data-category="alam">
+              <div class="card-image image-berastagi"><span class="card-category">ALAM</span><span class="card-index">02</span></div>
+              <div class="card-content">
+                <span class="card-meta">KARO · DATARAN TINGGI</span>
+                <h3>Berastagi & Gunung Sibayak</h3>
+                <p>Udara pegunungan, kebun dan pasar buah, serta jalur menuju kawasan Gunung Sibayak.</p>
+                <div class="card-actions">
+                  <button
+                    class="card-open"
+                    type="button"
+                    data-name="Berastagi & Gunung Sibayak"
+                    data-location="Kabupaten Karo, Sumatera Utara"
+                    data-description="Jelajahi suasana dataran tinggi Karo, singgahi pasar hasil bumi, dan nikmati panorama Gunung Sibayak. Pendakian memerlukan persiapan, perhatian pada cuaca, dan kepatuhan terhadap arahan setempat."
+                    data-highlight="Dataran tinggi · Hasil bumi Karo · Panorama gunung"
+                    data-tip="Gunakan pakaian berlapis. Periksa kondisi jalur dan status aktivitas gunung dari sumber resmi sebelum berangkat."
+                    data-map="berastagi"
+                  >
+                    Lihat detail <span aria-hidden="true">↗</span>
+                  </button>
+                  <button class="card-map" type="button" data-map-target="berastagi" aria-label="Tampilkan Berastagi pada peta">Peta</button>
+                </div>
+              </div>
+            </article>
+            <article class="destination-card" data-category="alam">
+              <div class="card-image image-lawang"><span class="card-category">ALAM</span><span class="card-index">03</span></div>
+              <div class="card-content">
+                <span class="card-meta">LANGKAT · KAWASAN LEUSER</span>
+                <h3>Bukit Lawang</h3>
+                <p>Desa di tepi hutan hujan dengan pengalaman alam bersama pemandu lokal.</p>
+                <div class="card-actions">
+                  <button
+                    class="card-open"
+                    type="button"
+                    data-name="Bukit Lawang"
+                    data-location="Bahorok, Kabupaten Langkat, Sumatera Utara"
+                    data-description="Bukit Lawang dikenal sebagai salah satu pintu masuk menuju kawasan Taman Nasional Gunung Leuser. Nikmati lingkungan sungai dan hutan dengan pemandu berizin, sambil menjaga jarak aman dari satwa liar."
+                    data-highlight="Hutan hujan · Sungai Bahorok · Interpretasi alam"
+                    data-tip="Ikuti panduan pemandu, jangan memberi makan atau menyentuh satwa liar, dan bawa kembali sampah Anda."
+                    data-map="lawang"
+                  >
+                    Lihat detail <span aria-hidden="true">↗</span>
+                  </button>
+                  <button class="card-map" type="button" data-map-target="lawang" aria-label="Tampilkan Bukit Lawang pada peta">Peta</button>
+                </div>
+              </div>
+            </article>
+            <article class="destination-card" data-category="alam">
+              <div class="card-image image-sipiso"><span class="card-category">ALAM</span><span class="card-index">04</span></div>
+              <div class="card-content">
+                <span class="card-meta">KARO · MEREK</span>
+                <h3>Air Terjun Sipiso-piso</h3>
+                <p>Air terjun tinggi dengan pemandangan perbukitan dan sisi utara Danau Toba.</p>
+                <div class="card-actions">
+                  <button
+                    class="card-open"
+                    type="button"
+                    data-name="Air Terjun Sipiso-piso"
+                    data-location="Kecamatan Merek, Kabupaten Karo, Sumatera Utara"
+                    data-description="Nikmati air terjun Sipiso-piso dan panorama alam di sekitarnya dari area pandang yang tersedia. Kondisi tangga, cuaca, dan akses dapat berubah mengikuti keadaan setempat."
+                    data-highlight="Air terjun · Panorama Danau Toba · Dataran tinggi Karo"
+                    data-tip="Gunakan alas kaki yang tidak licin dan perhatikan kondisi fisik saat menuruni atau menaiki tangga."
+                    data-map="sipiso"
+                  >
+                    Lihat detail <span aria-hidden="true">↗</span>
+                  </button>
+                  <button class="card-map" type="button" data-map-target="sipiso" aria-label="Tampilkan Air Terjun Sipiso-piso pada peta">Peta</button>
+                </div>
+              </div>
+            </article>
+            <article class="destination-card" data-category="budaya">
+              <div class="card-image image-nias"><span class="card-category">BUDAYA</span><span class="card-index">05</span></div>
+              <div class="card-content">
+                <span class="card-meta">NIAS · NIAS SELATAN</span>
+                <h3>Pulau Nias</h3>
+                <p>Warisan rumah adat, tradisi lompat batu, dan lanskap pesisir yang khas.</p>
+                <div class="card-actions">
+                  <button
+                    class="card-open"
+                    type="button"
+                    data-name="Pulau Nias"
+                    data-location="Kepulauan Nias, Sumatera Utara"
+                    data-description="Pulau Nias menghadirkan tradisi dan arsitektur yang beragam. Di Desa Bawömataluo, pengunjung dapat mengenal rumah adat dan tradisi hombo batu dengan panduan serta penghormatan terhadap masyarakat setempat."
+                    data-highlight="Rumah adat · Tradisi hombo batu · Budaya Nias"
+                    data-tip="Atur perjalanan antarpulau lebih awal. Hormati adat dan mintalah izin sebelum memotret warga atau upacara."
+                    data-map="nias"
+                  >
+                    Lihat detail <span aria-hidden="true">↗</span>
+                  </button>
+                  <button class="card-map" type="button" data-map-target="nias" aria-label="Tampilkan Pulau Nias pada peta">Peta</button>
+                </div>
+              </div>
+            </article>
+            <article class="destination-card" data-category="budaya">
+              <div class="card-image image-siallagan"><span class="card-category">BUDAYA</span><span class="card-index">06</span></div>
+              <div class="card-content">
+                <span class="card-meta">SAMOSIR · AMBARITA</span>
+                <h3>Huta Siallagan</h3>
+                <p>Rumah adat Batak Toba dan halaman bersejarah dengan kisah masyarakatnya.</p>
+                <div class="card-actions">
+                  <button
+                    class="card-open"
+                    type="button"
+                    data-name="Huta Siallagan"
+                    data-location="Ambarita, Kabupaten Samosir, Sumatera Utara"
+                    data-description="Kenali warisan budaya Batak Toba melalui rumah adat, halaman desa, dan batu-batu persidangan yang menjadi bagian dari kisah Huta Siallagan."
+                    data-highlight="Rumah adat Batak · Batu persidangan · Cerita masyarakat"
+                    data-tip="Ikuti arahan pemandu lokal dan mintalah izin sebelum memotret warga atau memasuki area tertentu."
+                    data-map="siallagan"
+                  >
+                    Lihat detail <span aria-hidden="true">↗</span>
+                  </button>
+                  <button class="card-map" type="button" data-map-target="siallagan" aria-label="Tampilkan Huta Siallagan pada peta">Peta</button>
+                </div>
+              </div>
+            </article>
+            <article class="destination-card" data-category="budaya">
+              <div class="card-image image-maimun"><span class="card-category">BUDAYA</span><span class="card-index">07</span></div>
+              <div class="card-content">
+                <span class="card-meta">KOTA MEDAN</span>
+                <h3>Istana Maimun</h3>
+                <p>Jejak Kesultanan Deli dalam salah satu landmark bersejarah Kota Medan.</p>
+                <div class="card-actions">
+                  <button
+                    class="card-open"
+                    type="button"
+                    data-name="Istana Maimun"
+                    data-location="Kota Medan, Sumatera Utara"
+                    data-description="Kunjungi salah satu ikon sejarah Medan dan pelajari jejak Kesultanan Deli melalui arsitektur istana serta koleksi yang dapat dilihat pengunjung."
+                    data-highlight="Sejarah Kesultanan Deli · Arsitektur · Warisan Kota Medan"
+                    data-tip="Periksa jam kunjungan dan ketentuan masuk sebelum datang. Kenakan pakaian yang sopan saat mengunjungi situs bersejarah."
+                    data-map="maimun"
+                  >
+                    Lihat detail <span aria-hidden="true">↗</span>
+                  </button>
+                  <button class="card-map" type="button" data-map-target="maimun" aria-label="Tampilkan Istana Maimun pada peta">Peta</button>
+                </div>
+              </div>
+            </article>
+          </div>
+          <p class="empty-state" id="emptyState" hidden>Tidak ada destinasi pada kategori ini.</p>
+        </div>
+      </section>
+
+      <section class="experience-section section-pad" id="pengalaman">
+        <div class="container">
+          <div class="section-topline">
+            <p class="eyebrow eyebrow-dark">RASA & TRADISI</p>
+            <span class="section-note">Kenali tempat lewat cerita yang diwariskan.</span>
+          </div>
+          <div class="experience-grid">
+            <div class="food-panel">
+              <h2>Wisata <em>kuliner</em></h2>
+              <p class="section-intro">Setiap daerah punya rasa yang tumbuh dari bahan, sejarah, dan kebiasaan masyarakatnya.</p>
+              <div class="food-feature">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Arsik_Ikan_Mas_1.jpg" alt="Hidangan arsik ikan mas" loading="lazy" />
+                <div>
+                  <span>BATAK TOBA</span>
+                  <h3>Arsik ikan mas</h3>
+                  <p>Hidangan ikan berbumbu rempah yang lekat dengan tradisi Batak Toba.</p>
+                </div>
+              </div>
+              <div class="food-thumbnails">
+                <figure>
+                  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/Mie_Gomak_1.jpg" alt="Mie gomak khas Sumatera Utara" loading="lazy" />
+                  <figcaption>Mie gomak</figcaption>
+                </figure>
+                <figure>
+                  <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Bika_ambon_pandan.jpg/1280px-Bika_ambon_pandan.jpg" alt="Bika ambon pandan khas Medan" loading="lazy" />
+                  <figcaption>Bika ambon</figcaption>
+                </figure>
+              </div>
+              <div class="food-list">
+                <article>
+                  <span>01</span>
+                  <div>
+                    <h3>Bika ambon</h3>
+                    <p>Kue bertekstur khas yang populer sebagai buah tangan dari Medan.</p>
+                  </div>
+                </article>
+                <article>
+                  <span>02</span>
+                  <div>
+                    <h3>Saksang</h3>
+                    <p>Hidangan tradisional Batak; tanyakan bahan dan cara pengolahannya.</p>
+                  </div>
+                </article>
+                <article>
+                  <span>03</span>
+                  <div>
+                    <h3>Mie gomak</h3>
+                    <p>Mi khas Toba dengan racikan bumbu yang kaya rasa.</p>
+                  </div>
+                </article>
+                <article>
+                  <span>04</span>
+                  <div>
+                    <h3>Ombus-ombus</h3>
+                    <p>Kudapan tradisional dari kawasan Tapanuli Utara.</p>
+                  </div>
+                </article>
+                <article>
+                  <span>05</span>
+                  <div>
+                    <h3>Kopi Sidikalang</h3>
+                    <p>Kopi dari daerah Dairi yang dikenal di antara produk lokal Sumatera Utara.</p>
+                  </div>
+                </article>
+              </div>
+              <p class="diet-note">Catatan: beberapa hidangan memiliki bahan yang tidak cocok untuk semua orang. Tanyakan komposisi kepada penjual bila memiliki alergi atau pantangan.</p>
+            </div>
+            <div class="culture-panel">
+              <p class="eyebrow eyebrow-dark">KEBERAGAMAN BUDAYA</p>
+              <h2>Beragam akar,<br /><em>satu Sumatera Utara.</em></h2>
+              <p class="section-intro">Kenali identitas budaya dengan terbuka dan hormati perbedaan tradisi di tiap komunitas.</p>
+              <div class="culture-list">
+                <article>
+                  <span>01</span>
+                  <div>
+                    <h3>Batak Toba</h3>
+                    <p>Ulos, gondang, dan tradisi di sekitar Danau Toba.</p>
+                  </div>
+                </article>
+                <article>
+                  <span>02</span>
+                  <div>
+                    <h3>Karo</h3>
+                    <p>Rumah adat siwaluh jabu dan kesenian landek.</p>
+                  </div>
+                </article>
+                <article>
+                  <span>03</span>
+                  <div>
+                    <h3>Mandailing</h3>
+                    <p>Gordang sambilan dan tradisi masyarakat Mandailing.</p>
+                  </div>
+                </article>
+                <article>
+                  <span>04</span>
+                  <div>
+                    <h3>Simalungun</h3>
+                    <p>Warisan rumah bolon dan ragam kesenian Simalungun.</p>
+                  </div>
+                </article>
+                <article>
+                  <span>05</span>
+                  <div>
+                    <h3>Pakpak</h3>
+                    <p>Arsitektur tradisional dan ekspresi budaya Pakpak.</p>
+                  </div>
+                </article>
+                <article>
+                  <span>06</span>
+                  <div>
+                    <h3>Melayu</h3>
+                    <p>Jejak Kesultanan Deli, seni, dan tradisi Melayu.</p>
+                  </div>
+                </article>
+                <article>
+                  <span>07</span>
+                  <div>
+                    <h3>Nias</h3>
+                    <p>Omo hada, seni, dan tradisi hombo batu.</p>
+                  </div>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="map-section section-pad" id="peta">
+        <div class="container">
+          <div class="section-topline">
+            <p class="eyebrow eyebrow-dark">PETA WISATA</p>
+            <span class="section-note">Pilih tujuan untuk melihat lokasinya.</span>
+          </div>
+          <div class="section-heading">
+            <h2>Temukan jalan<br />menuju <em>petualangan.</em></h2>
+            <p>Pilih destinasi untuk melihat penanda lokasi. Buka peta penuh untuk memeriksa rute dan kondisi perjalanan terkini.</p>
+          </div>
+          <div class="map-layout">
+            <div class="map-controls">
+              <label for="mapSelect">Pilih destinasi</label>
+              <select id="mapSelect">
+                <option value="toba" data-lat="2.675" data-lon="98.875" data-label="Danau Toba / Samosir">Danau Toba & Samosir</option>
+                <option value="berastagi" data-lat="3.194" data-lon="98.502" data-label="Berastagi">Berastagi</option>
+                <option value="lawang" data-lat="3.55" data-lon="98.13" data-label="Bukit Lawang">Bukit Lawang</option>
+                <option value="sipiso" data-lat="2.916" data-lon="98.522" data-label="Air Terjun Sipiso-piso">Air Terjun Sipiso-piso</option>
+                <option value="nias" data-lat="0.57" data-lon="97.742" data-label="Bawömataluo, Nias">Pulau Nias · Bawömataluo</option>
+                <option value="siallagan" data-lat="2.683" data-lon="98.829" data-label="Huta Siallagan">Huta Siallagan</option>
+                <option value="maimun" data-lat="3.575" data-lon="98.684" data-label="Istana Maimun, Medan">Istana Maimun · Medan</option>
+              </select>
+              <p class="map-selected" id="mapSelected">Danau Toba / Samosir</p>
+              <p class="map-disclaimer">Peta memerlukan koneksi internet. Lokasi dan rute dapat berubah; konfirmasi arah sebelum berangkat.</p>
+              <a class="button button-dark" id="directionsLink" href="https://www.google.com/maps/dir/?api=1&destination=2.675%2C98.875" target="_blank" rel="noopener noreferrer">Petunjuk arah <span aria-hidden="true">↗</span></a>
+              <a class="map-external" id="openMapLink" href="https://www.openstreetmap.org/?mlat=2.675&mlon=98.875#map=12/2.675/98.875" target="_blank" rel="noopener noreferrer">Buka di OpenStreetMap</a>
+            </div>
+            <div class="map-frame-wrap">
+              <iframe
+                id="mapFrame"
+                title="Peta wisata Sumatera Utara"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=98.72%2C2.56%2C99.02%2C2.79&layer=mapnik&marker=2.675%2C98.875"
+                loading="lazy"
+                referrerpolicy="no-referrer"
+              ></iframe>
+              <p>© <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer">OpenStreetMap contributors</a></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="gallery-section section-pad" id="galeri">
+        <div class="container">
+          <div class="section-topline">
+            <p class="eyebrow eyebrow-dark">GALERI WISATA</p>
+            <span class="section-note">Sekilas lanskap, tradisi, dan kehidupan lokal.</span>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-photo gallery-large">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Danau_Toba_-_Sumut.jpg/1280px-Danau_Toba_-_Sumut.jpg" alt="Pemandangan Danau Toba" loading="lazy" />
+              <figcaption>Danau Toba · Samosir</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img
+                src="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Rumah_adat_di_cagar_budaya_Huta_Siallagan.jpg/1280px-Rumah_adat_di_cagar_budaya_Huta_Siallagan.jpg"
+                alt="Rumah adat di kawasan Huta Siallagan"
+                loading="lazy"
+              />
+              <figcaption>Rumah adat · Huta Siallagan</figcaption>
+            </figure>
+            <figure class="gallery-photo">
+              <img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Gunung_Sibayak_Sumatra.jpg/1280px-Gunung_Sibayak_Sumatra.jpg" alt="Lanskap Gunung Sibayak" loading="lazy" />
+              <figcaption>Dataran tinggi Karo</figcaption>
+            </figure>
+            <figure class="gallery-video">
+              <video id="tobaVideo" controls preload="metadata" poster="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Danau_Toba_-_Sumut.jpg/1280px-Danau_Toba_-_Sumut.jpg">
+                <source src="./assets/videos/Sunset_in_Lake_Toba.webm" type="video/webm" />
+                Browser Anda belum mendukung video HTML5.
+              </video>
+              <figcaption>Senja di Danau Toba · Video: Nafisathallah</figcaption>
+            </figure>
+          </div>
+          <p class="media-status">Unduh video dari <a href="https://commons.wikimedia.org/wiki/File:Sunset_in_Lake_Toba.webm" target="_blank" rel="noopener noreferrer">Wikimedia Commons ↗</a>, lalu simpan ke <code>assets/videos/Sunset_in_Lake_Toba.webm</code>.</p>
+          <p class="media-status" id="videoStatus" hidden>File lokal belum tersedia. Simpan video ke folder assets/videos, lalu muat ulang halaman.</p>
+        </div>
+      </section>
+
+      <section class="itinerary-section section-pad" id="rencana">
+        <div class="container">
+          <div class="section-topline">
+            <p class="eyebrow eyebrow-dark">PAKET & REKOMENDASI</p>
+            <span class="section-note">Contoh rute mandiri—sesuaikan dengan kondisi perjalanan.</span>
+          </div>
+          <div class="section-heading">
+            <h2>Waktu Anda,<br /><em>cara Anda menjelajah.</em></h2>
+            <p>Pilih durasi untuk melihat inspirasi rute. Perjalanan antardaerah memerlukan waktu; periksa jadwal transportasi dan kondisi jalan.</p>
+          </div>
+          <div class="day-tabs" role="group" aria-label="Pilih durasi rekomendasi wisata">
+            <button type="button" class="day-tab active" data-days="1" aria-pressed="true">1 hari</button>
+            <button type="button" class="day-tab" data-days="2" aria-pressed="false">2 hari</button>
+            <button type="button" class="day-tab" data-days="3" aria-pressed="false">3 hari</button>
+          </div>
+          <div class="itinerary-card" aria-live="polite">
+            <div class="itinerary-days"><span id="itineraryDuration">1 HARI</span><span>INSPIRASI RUTE</span></div>
+            <div class="itinerary-content">
+              <h3 id="itineraryTitle">Medan: sejarah & cita rasa</h3>
+              <p id="itineraryDescription">Jelajahi kawasan bersejarah Medan, kunjungi Istana Maimun, lalu tutup hari dengan mencicipi hidangan lokal.</p>
+              <div class="route-stops" id="routeStops"><span>Istana Maimun</span><i>→</i><span>Kuliner Medan</span></div>
+              <p class="itinerary-note" id="itineraryNote">Rute dalam kota; sesuaikan urutan dengan jam buka dan kondisi lalu lintas.</p>
+            </div>
+            <a class="button button-dark" id="routeLink" href="https://www.google.com/maps/dir/?api=1&destination=Istana+Maimun+Medan" target="_blank" rel="noopener noreferrer">Lihat rute di Google Maps <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="souvenir-section section-pad">
+        <div class="container">
+          <div class="section-topline">
+            <p class="eyebrow eyebrow-dark">OLEH-OLEH PILIHAN</p>
+            <span class="section-note">Bawa pulang cerita, dukung perajin dan usaha lokal.</span>
+          </div>
+          <div class="souvenir-grid">
+            <article>
+              <span class="souvenir-icon">01</span>
+              <h3>Kain Ulos</h3>
+              <p>Kain tradisional Batak dengan ragam motif dan makna. Belilah dari penenun atau penjual yang dapat menjelaskan asal-usulnya.</p>
+            </article>
+            <article>
+              <span class="souvenir-icon">02</span>
+              <h3>Kopi Sidikalang</h3>
+              <p>Pilih kopi dari Dairi dan perhatikan informasi asal serta proses pada kemasan.</p>
+            </article>
+            <article>
+              <span class="souvenir-icon">03</span>
+              <h3>Bika Ambon</h3>
+              <p>Kudapan khas Medan yang mudah ditemukan di toko oleh-oleh; cek tanggal produksi dan daya simpannya.</p>
+            </article>
+            <article>
+              <span class="souvenir-icon">04</span>
+              <h3>Kerajinan Nias</h3>
+              <p>Kenali ukiran dan kerajinan lokal. Pastikan produk dibeli secara bertanggung jawab dan sesuai aturan bagasi.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="events-section section-pad">
+        <div class="container">
+          <div class="section-topline">
+            <p class="eyebrow eyebrow-dark">KALENDER BUDAYA</p>
+            <span class="section-note">Tanggal dan pelaksanaan dapat berubah setiap tahun.</span>
+          </div>
+          <h2>Rayakan tradisi<br />di <em>setiap musim.</em></h2>
+          <div class="events-grid">
+            <article>
+              <span>TOBA · BUDAYA</span>
+              <h3>Festival Danau Toba</h3>
+              <p>Perayaan budaya dan kreativitas kawasan Danau Toba. Periksa pengumuman penyelenggara untuk edisi dan jadwal terbaru.</p>
+            </article>
+            <article>
+              <span>NIAS · TRADISI</span>
+              <h3>Pesta Ya'ahowu</h3>
+              <p>Ajang budaya Nias yang menampilkan tradisi, seni, dan kebersamaan. Konfirmasi lokasi kegiatan dan kalender tahun berjalan.</p>
+            </article>
+            <article>
+              <span>KARO · LOKAL</span>
+              <h3>Festival Bunga & Buah Berastagi</h3>
+              <p>Perayaan hasil bumi dan potensi lokal dataran tinggi Karo. Jadwal dan rangkaian acara diumumkan oleh penyelenggara.</p>
+            </article>
+          </div>
+          <p class="notice-line">Sebelum berangkat, verifikasi tanggal, tiket, dan perubahan acara melalui kanal resmi penyelenggara.</p>
+        </div>
+      </section>
+
+      <section class="stay-section section-pad">
+        <div class="container">
+          <div class="section-topline">
+            <p class="eyebrow eyebrow-dark">PILIHAN PENGINAPAN</p>
+            <span class="section-note">Area menginap untuk membantu menyusun rencana.</span>
+          </div>
+          <h2>Beristirahat dekat<br />dengan <em>tujuan Anda.</em></h2>
+          <div class="stay-grid">
+            <article>
+              <span class="stay-area">SAMOSIR & PARAPAT</span>
+              <h3>Danau Toba</h3>
+              <p>Hotel tepi danau, penginapan keluarga, dan homestay. Pertimbangkan titik keberangkatan kapal saat memilih lokasi.</p>
+              <a href="https://www.google.com/maps/search/hotel+Samosir+Sumatera+Utara" target="_blank" rel="noopener noreferrer">Cari penginapan sekitar ↗</a>
+            </article>
+            <article>
+              <span class="stay-area">KARO</span>
+              <h3>Berastagi</h3>
+              <p>Hotel, vila, dan guesthouse di kawasan dataran tinggi. Pilih lokasi sesuai rencana menuju pusat kota atau jalur alam.</p>
+              <a href="https://www.google.com/maps/search/penginapan+Berastagi" target="_blank" rel="noopener noreferrer">Cari penginapan sekitar ↗</a>
+            </article>
+            <article>
+              <span class="stay-area">LANGKAT</span>
+              <h3>Bukit Lawang</h3>
+              <p>Guesthouse, homestay, dan eco-lodge di sekitar desa. Tanyakan kebijakan konservasi dan layanan pemandu sebelum memesan.</p>
+              <a href="https://www.google.com/maps/search/penginapan+Bukit+Lawang" target="_blank" rel="noopener noreferrer">Cari penginapan sekitar ↗</a>
+            </article>
+            <article>
+              <span class="stay-area">NIAS</span>
+              <h3>Pulau Nias</h3>
+              <p>Hotel dan homestay di sekitar kota maupun kawasan pesisir. Cocokkan lokasi dengan jadwal transportasi antarpulau.</p>
+              <a href="https://www.google.com/maps/search/penginapan+Pulau+Nias" target="_blank" rel="noopener noreferrer">Cari penginapan sekitar ↗</a>
+            </article>
+          </div>
+          <p class="notice-line">Nama properti, tarif, ulasan, dan ketersediaan berubah. Gunakan tautan pencarian untuk memeriksa informasi terbaru sebelum memesan.</p>
+        </div>
+      </section>
+
+      <section class="travel-guide section-pad">
+        <div class="container">
+          <div class="section-topline">
+            <p class="eyebrow eyebrow-dark">TIPS & PANDUAN</p>
+            <span class="section-note">Persiapan sederhana membuat perjalanan lebih nyaman.</span>
+          </div>
+          <h2>Berangkat dengan<br /><em>rencana yang matang.</em></h2>
+          <div class="guide-grid">
+            <article>
+              <span>01 · WAKTU BERKUNJUNG</span>
+              <h3>Ikuti cuaca dan musim</h3>
+              <p>Cuaca berbeda di tiap wilayah. Periksa prakiraan BMKG dan kondisi destinasi sebelum memilih tanggal, terutama untuk aktivitas luar ruang.</p>
+              <a href="https://www.bmkg.go.id/" target="_blank" rel="noopener noreferrer">Cek prakiraan BMKG ↗</a>
+            </article>
+            <article>
+              <span>02 · PERLENGKAPAN</span>
+              <h3>Siapkan sesuai tujuan</h3>
+              <p>Bawa alas kaki yang nyaman, pelindung hujan, obat pribadi, tabir surya, dan pakaian hangat untuk dataran tinggi.</p>
+            </article>
+            <article>
+              <span>03 · PERKIRAAN BIAYA</span>
+              <h3>Hitung komponen utama</h3>
+              <p>Rencanakan transportasi, penginapan, makan, tiket, pemandu, dan penyeberangan. Tarif berubah menurut tanggal dan penyedia—cek harga aktual sebelum berangkat.</p>
+            </article>
+            <article>
+              <span>04 · ETIKA & KEAMANAN</span>
+              <h3>Hormati tempat yang dikunjungi</h3>
+              <p>Ikuti petunjuk lokal, jaga kebersihan, minta izin sebelum memotret, dan gunakan pemandu resmi untuk kegiatan alam.</p>
+            </article>
+          </div>
+          <form class="budget-calculator" id="budgetForm">
+            <div class="budget-heading">
+              <p class="eyebrow eyebrow-dark">KALKULATOR RENCANA</p>
+              <h3>Perkirakan anggaran perjalanan</h3>
+              <p>Isi dengan harga terbaru yang Anda temukan dari operator dan penginapan.</p>
+            </div>
+            <div class="budget-fields">
+              <label>Jumlah wisatawan<input name="people" type="number" min="1" max="100" step="1" value="2" required /></label>
+              <label>Jumlah hari<input name="days" type="number" min="1" max="30" step="1" value="2" required /></label>
+              <label>Transportasi total grup (Rp)<input name="transport" type="number" min="0" step="1000" value="0" required /></label>
+              <label>Penginapan / orang / malam (Rp)<input name="stay" type="number" min="0" step="1000" value="0" required /></label>
+              <label>Makan / orang / hari (Rp)<input name="meals" type="number" min="0" step="1000" value="0" required /></label>
+              <label>Tiket & pemandu / orang (Rp)<input name="activities" type="number" min="0" step="1000" value="0" required /></label>
+            </div>
+            <div class="budget-footer">
+              <p class="budget-disclaimer">Rumus: transportasi grup + (biaya per orang × jumlah wisatawan). Penginapan dihitung untuk jumlah malam (hari − 1). Ini estimasi mandiri, bukan penawaran harga.</p>
+              <button class="button button-dark" type="submit">Hitung estimasi <span aria-hidden="true">→</span></button>
+            </div>
+            <p class="budget-result" id="budgetResult" aria-live="polite">Masukkan biaya untuk melihat estimasi total dan biaya per orang.</p>
+          </form>
+        </div>
+      </section>
+
+      <section class="transport-section section-pad">
+        <div class="container transport-layout">
+          <div>
+            <p class="eyebrow eyebrow-dark">TRANSPORTASI</p>
+            <h2>Rute dimulai<br />dari <em>perjalanan.</em></h2>
+            <p class="section-intro">Pilih moda sesuai tujuan dan waktu. Jadwal, rute, serta operator dapat berubah—konfirmasi langsung sebelum membeli tiket.</p>
+          </div>
+          <div class="transport-list">
+            <article>
+              <span>UDARA</span>
+              <div>
+                <h3>Pesawat</h3>
+                <p>Bandara Kualanamu melayani kawasan Medan; Bandara Binaka menjadi akses udara menuju Nias.</p>
+              </div>
+            </article>
+            <article>
+              <span>KERETA</span>
+              <div>
+                <h3>Kereta api</h3>
+                <p>Kereta Bandara menghubungkan Kualanamu dengan Medan. Cek jadwal dan titik keberangkatan terkini.</p>
+              </div>
+            </article>
+            <article>
+              <span>JALAN DARAT</span>
+              <div>
+                <h3>Bus & kendaraan</h3>
+                <p>Bus, travel, dan kendaraan sewa menghubungkan Medan dengan berbagai kota dan kawasan wisata.</p>
+              </div>
+            </article>
+            <article>
+              <span>LAUT</span>
+              <div>
+                <h3>Kapal & feri</h3>
+                <p>Feri melayani penyeberangan di kawasan Danau Toba; perjalanan ke Nias juga dapat melibatkan kapal dari Sibolga.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="reviews-section section-pad" id="ulasan">
+        <div class="container reviews-layout">
+          <div>
+            <p class="eyebrow eyebrow-dark">CERITA PENGUNJUNG</p>
+            <h2>Bagikan pengalaman<br /><em>perjalanan Anda.</em></h2>
+            <p class="review-disclaimer">Ulasan disimpan hanya di browser perangkat ini. Belum dikirim ke server atau ditampilkan kepada pengunjung lain.</p>
+            <div class="review-list" id="reviewList" aria-live="polite"><p class="review-empty">Belum ada cerita. Jadilah yang pertama berbagi.</p></div>
+          </div>
+          <form class="review-form" id="reviewForm">
+            <label for="reviewName">Nama</label>
+            <input id="reviewName" name="name" type="text" maxlength="40" required placeholder="Nama Anda" />
+            <label for="reviewDestination">Destinasi</label>
+            <select id="reviewDestination" name="destination" required>
+              <option value="">Pilih destinasi</option>
+              <option>Danau Toba & Samosir</option>
+              <option>Berastagi</option>
+              <option>Bukit Lawang</option>
+              <option>Pulau Nias</option>
+              <option>Air Terjun Sipiso-piso</option>
+              <option>Lainnya</option>
+            </select>
+            <label for="reviewRating">Penilaian</label>
+            <select id="reviewRating" name="rating" required>
+              <option value="5">★★★★★ — Sangat berkesan</option>
+              <option value="4">★★★★☆ — Menyenangkan</option>
+              <option value="3">★★★☆☆ — Cukup baik</option>
+              <option value="2">★★☆☆☆ — Perlu ditingkatkan</option>
+              <option value="1">★☆☆☆☆ — Kurang sesuai</option>
+            </select>
+            <label for="reviewMessage">Cerita singkat</label>
+            <textarea id="reviewMessage" name="message" rows="4" maxlength="400" required placeholder="Apa yang paling Anda ingat?"></textarea>
+            <button class="button button-dark" type="submit">Simpan cerita di perangkat ini <span aria-hidden="true">→</span></button>
+            <p class="form-status" id="reviewStatus" aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="about-section section-pad" id="tentang">
+        <div class="container about-layout">
+          <div>
+            <p class="eyebrow">TENTANG WONDERFUL NORTH SUMATRA</p>
+            <h2>Kenali lebih dekat.<br /><em>Jelajahi dengan bijak.</em></h2>
+            <p class="about-copy">
+              Wonderful North Sumatra adalah media informasi dan promosi pariwisata yang memperkenalkan destinasi, budaya, kuliner, dan potensi lokal Sumatera Utara. Kami ingin membantu wisatawan menemukan inspirasi dan menyusun perjalanan
+              yang lebih terarah.
+            </p>
+            <p class="about-note">Informasi di situs ini bersifat panduan umum, bukan layanan pemesanan. Pastikan detail terbaru melalui operator dan penyelenggara resmi.</p>
+          </div>
+          <div class="contact-card">
+            <span class="contact-kicker">HUBUNGI PENGELOLA</span>
+            <h3>Punya pertanyaan atau masukan?</h3>
+            <a href="mailto:iorilibrary1@gmail.com"><span>EMAIL</span>iorilibrary1@gmail.com <b aria-hidden="true">↗</b></a>
+            <a href="https://wa.me/6288287000116" target="_blank" rel="noopener noreferrer"><span>WHATSAPP</span>0882 8700 0116 <b aria-hidden="true">↗</b></a>
+            <a href="https://www.instagram.com/ioripasaribu/" target="_blank" rel="noopener noreferrer"><span>INSTAGRAM</span>@ioripasaribu <b aria-hidden="true">↗</b></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <a class="brand footer-brand" href="#home" aria-label="Wonderful North Sumatra, kembali ke atas">
+          <span class="brand-symbol" aria-hidden="true">W</span>
+          <span class="brand-name">WONDERFUL <span>NORTH SUMATRA</span></span>
+        </a>
+        <p>Explore the Wonders, Experience the Beauty of North Sumatra. 🌿</p>
+        <a class="back-top" href="#home">KEMBALI KE ATAS ↑</a>
+      </div>
+      <div class="container photo-credits">
+        <details>
+          <summary>Kredit foto & video</summary>
+          <ul>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Danau_Toba_-_Sumut.jpg">Danau Toba — RosmaSaragih</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Gunung_Sibayak_Sumatra.jpg">Gunung Sibayak — Jan Kranendonk</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Bukit_Lawang,_Langkat_Regency,_North_Sumatra,_Indonesia.jpg">Bukit Lawang — Madeleine Holland</a>, <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Daya_Tarik_Air_Terjun_Sipiso-piso.jpg">Sipiso-piso — Bayu Andika</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Hombo_Batu,_Pulau_Nias.jpg">Hombo Batu, Nias — A Teach</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Rumah_adat_di_cagar_budaya_Huta_Siallagan.jpg">Huta Siallagan — Nafisathallah</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Istana_Maimun_Medan.jpg">Istana Maimun — Ramada Febrian</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Arsik_Ikan_Mas_1.jpg">Arsik — Gunawan Kartapranata</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Mie_Gomak_1.jpg">Mie Gomak — Gunawan Kartapranata</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Bika_ambon_pandan.jpg">Bika ambon pandan — Agus Damanik</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>.</li>
+            <li><a href="https://commons.wikimedia.org/wiki/File:Sunset_in_Lake_Toba.webm">Sunset in Lake Toba — Nafisathallah</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</li>
+          </ul>
+          <p>Foto ditampilkan dengan pemotongan ukuran yang disesuaikan untuk tata letak.</p>
+        </details>
+      </div>
+    </footer>
+
+    <dialog class="destination-modal" id="destinationModal" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" aria-label="Tutup detail">×</button>
+      <p class="eyebrow eyebrow-dark">CATATAN DESTINASI</p>
+      <h2 id="modalTitle"></h2>
+      <p class="modal-location"></p>
+      <p class="modal-description"></p>
+      <div class="modal-highlights">
+        <span class="modal-label">YANG DAPAT DINIKMATI</span>
+        <p class="modal-highlight-text"></p>
+      </div>
+      <div class="modal-tip">
+        <span aria-hidden="true">i</span>
+        <p class="modal-tip-text"></p>
+      </div>
+      <button class="button button-dark modal-map-link" id="modalMapLink" type="button">Lihat di peta <span aria-hidden="true">↗</span></button>
+    </dialog>
+
+    <script src="script.js"></script>
+  </body>
+</html>
